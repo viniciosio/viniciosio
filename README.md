@@ -1,16 +1,64 @@
-## Hi there 👋
+Olá, eu sou o Vinicios 👋
 
-<!--
-**viniciosio/viniciosio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Full Stack Júnior. Crio sites e aplicações web completos, do layout ao deploy, com interface bem feita e código limpo.
 
-Here are some ideas to get you started:
+Projetos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+
+
+
+Projeto
+
+
+
+O que é
+
+
+
+Site
+
+
+
+
+
+Manu Personalizados
+
+
+
+Catálogo de produtos personalizados com pedidos pelo WhatsApp
+
+
+
+Ver site
+
+
+
+
+
+CarvalhoEnergia
+
+
+
+Site de serviços elétricos em máquinas pesadas e geradores
+
+
+
+Ver site
+
+Tecnologias
+
+
+
+
+
+
+
+
+Contato
+
+LinkedIn · viniciossantossouzaoficial@gmail.com
+
+Aberto a vagas de desenvolvedor júnior, remoto ou híbrido.
